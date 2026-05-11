@@ -3,6 +3,7 @@ import { Hero } from './components/Hero'
 import { Gallery } from './components/Gallery'
 import { About } from './components/About'
 import { Testimonials } from './components/Testimonials'
+import { ProjectDetails } from './components/ProjectDetails'
 import { ContactFooter } from './components/ContactFooter'
 
 export default function App() {
@@ -14,6 +15,7 @@ export default function App() {
         <Gallery />
         <About />
         <Testimonials />
+        <ProjectDetails />
         <ContactFooter />
       </main>
     </div>

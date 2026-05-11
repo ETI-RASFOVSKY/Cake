@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Heebo", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Noto Serif Hebrew", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "IBM Plex Sans Hebrew", "Heebo", system-ui, sans-serif;
+  --font-serif: "Frank Ruhl Libre", "Noto Serif Hebrew", Georgia, serif;
+  --font-accent: "Cormorant Garamond", "Frank Ruhl Libre", Georgia, serif;
   --color-cream-50: #fdfbf7;
   --color-cream-100: #f7f2e8;
   --color-cream-200: #efe6d5;
@@ -19,6 +20,7 @@
 
   body {
     @apply bg-cream-50 text-chocolate antialiased font-sans;
+    font-feature-settings: "kern" 1, "liga" 1;
   }
 
   ::selection {

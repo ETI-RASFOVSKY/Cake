@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { MapPin, Phone, MessageCircle } from 'lucide-react'
+import { IMAGES } from '../assets/images'
 import { ADDRESS, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_E164 } from '../constants'
 import { fadeUp } from '../lib/motion'
 
@@ -21,8 +22,10 @@ export function ContactFooter() {
         <div className="space-y-8">
           <motion.div variants={fadeUp}>
             <p className="text-[11px] font-semibold uppercase tracking-[0.45em] text-gold-muted">להזמנה</p>
-            <h2 className="mt-2 font-serif text-3xl text-cream-50 sm:text-[2.125rem]">בואו נתכנן את השכבות יחד</h2>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-cream-100/85">
+            <h2 className="mt-2 font-serif text-3xl font-medium leading-tight text-cream-50 sm:text-[2.125rem]">
+              בואו נתכנן את השכבות יחד
+            </h2>
+            <p className="mt-3 max-w-md text-sm leading-[1.75] text-cream-100/85">
               מענה מהיר באפליקציית ההודעות או בשיחת טלפון — נשוב עם סקיצות חומרי גלם, ספירות מנות והקפאה מתאימה.
             </p>
           </motion.div>
@@ -75,18 +78,24 @@ export function ContactFooter() {
           </motion.div>
         </div>
 
-        <motion.div variants={fadeUp} className="overflow-hidden rounded-[1.75rem] border border-gold/20 bg-chocolate-light/50 shadow-2xl">
-          <img
-            src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1100&q=80"
-            alt="מטבח מאפה בוטיק עם עוגות מעוצבות"
-            decoding="async"
-            className="h-56 w-full object-cover sm:h-72 lg:h-full lg:min-h-[320px]"
-          />
+        <motion.div variants={fadeUp} className="flex min-h-0 overflow-hidden rounded-[1.75rem] border border-gold/20 bg-chocolate-light/50 shadow-2xl">
+          <div className="relative aspect-square w-full min-h-[17rem] sm:aspect-video sm:min-h-[18rem] lg:aspect-auto lg:h-full lg:min-h-[340px]">
+            <img
+              src={IMAGES.contactBanner}
+              alt="מגוון קינוחים בכוסות זכוכית — קינוחי בוטיק"
+              decoding="async"
+              loading="lazy"
+              sizes="(min-width: 1024px) 42vw, 100vw"
+              className="absolute inset-0 h-full w-full object-cover object-center"
+            />
+          </div>
         </motion.div>
       </motion.div>
 
-      <div className="mx-auto mt-14 max-w-6xl border-t border-cream-50/10 pt-8 text-center text-xs text-cream-100/60">
-        © {new Date().getFullYear()} רגעים מתוקים · Sweet Moments — כל הזכויות שמורות.
+      <div className="mx-auto mt-14 max-w-6xl border-t border-cream-50/10 pt-8 text-center text-xs leading-relaxed text-cream-100/60">
+        © {new Date().getFullYear()}{' '}
+        <span className="font-serif text-cream-100/85">רגעים מתוקים</span> ·{' '}
+        <span className="font-accent text-[13px] italic text-cream-100/85">Sweet Moments</span> — כל הזכויות שמורות.
       </div>
     </footer>
   )

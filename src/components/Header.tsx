@@ -6,6 +6,7 @@ const NAV = [
   { href: '#collection', label: 'קולקציה' },
   { href: '#about', label: 'אודות' },
   { href: '#stories', label: 'מה אומרים' },
+  { href: '#project', label: 'פירוט הפרויקט' },
   { href: '#contact', label: 'יצירת קשר' },
 ] as const
 
@@ -26,7 +27,7 @@ export function Header() {
           </span>
           <span className="font-serif text-lg font-semibold tracking-tight text-chocolate sm:text-xl">
             רגעים מתוקים
-            <span className="mt-0.5 block font-sans text-[10px] font-medium uppercase tracking-[0.4em] text-chocolate-light sm:text-[11px]">
+            <span className="mt-0.5 block font-accent text-[11px] font-semibold italic tracking-[0.32em] text-chocolate-light sm:text-[12px]">
               Sweet Moments
             </span>
           </span>

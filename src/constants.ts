@@ -1,11 +1,12 @@
+import { IMAGES } from './assets/images'
+
 /** Placeholder Israeli number for demo — swap for production. */
 export const PHONE_DISPLAY = '+972 (58) 500-7890'
 export const PHONE_TEL = '+972585007890'
 
 export const WHATSAPP_E164 = '972585007890'
 
-export const ADDRESS =
-  'רח\' יעבץ 14, מאה שערים, ירושלים'
+export const ADDRESS = "רח' יעבץ 14, מאה שערים, ירושלים"
 
 export const GALLERY_ITEMS = [
   {
@@ -13,27 +14,30 @@ export const GALLERY_ITEMS = [
     title: 'Custom Cakes',
     blurb:
       'עוגות לאירועים — שכבות פרווה ובצק פריך שנלשים בעבודת יד, קרם וניל בורבון והתאמה צבעונית מלאה לקונספט שלך.',
-    image:
-      'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80',
-    alt: 'עוגת חתונה פרימיום עם פרחים מאכלים',
+    image: IMAGES.galleryCakes,
+    alt: 'עוגה חגיגית רב־שכבתית עם פרחים מאכליים',
+    objectPositionClass: 'object-[center_30%]',
+    aspectClass: 'aspect-[3/5] w-full md:aspect-[10/13]',
   },
   {
     category: 'עוגות שמרים',
     title: 'Yeast Cakes',
     blurb:
       'שמרים איטיים, תסיסה ארוכת לילות וגלזורות קרמל בעדינות. טעימות מתקתקות ובעלות מרקם שמפתיע בכל ביס.',
-    image:
-      'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80',
-    alt: 'עוגת בריוש פרימיום על גבי לוח במטבח',
+    image: IMAGES.galleryYeast,
+    alt: 'עוגות שמרים ובראנץ פרימום על משטח מעץ',
+    objectPositionClass: 'object-[center_45%]',
+    aspectClass: 'aspect-[3/5] w-full md:aspect-[10/13]',
   },
   {
     category: 'עוגיות בוטיק',
     title: 'Boutique Cookies',
     blurb:
       'גלזורות פרלינה צרפתיות, פרלינים פרוסים ובצק חמאה פריך שנאפה בקבוצות קטנות — לחווייה יומית מהודרת.',
-    image:
-      'https://images.unsplash.com/photo-1558636508-e0db3814bd93?auto=format&fit=crop&w=1200&q=80',
-    alt: 'מגוון קינוחים וזילוף פריך בסגנון פריזאי',
+    image: IMAGES.galleryCookies,
+    alt: 'מארז עוגיות בוטיק מעוטרות פרלינים',
+    objectPositionClass: 'object-[center_40%]',
+    aspectClass: 'aspect-[3/5] w-full md:aspect-[10/13]',
   },
 ] as const
 

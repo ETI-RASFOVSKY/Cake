@@ -22,7 +22,7 @@ export function Testimonials() {
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="text-center">
           <Quote className="mx-auto mb-6 h-9 w-9 text-gold" aria-hidden />
           <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.45em] text-gold-muted">סיפורים מהשטח</p>
-          <h2 className="px-4 font-serif text-3xl text-chocolate sm:px-0">
+          <h2 className="px-4 font-serif text-3xl font-medium leading-snug text-chocolate sm:px-0">
             ברים בשכונה, ארוחות שבת וכלות שמגלגלות פרח אכיל בשולחן הקינוחים
           </h2>
           <div className="mx-auto mt-8 max-w-3xl rounded-3xl border border-gold/20 bg-gradient-to-bl from-white to-cream-100 p-8 sm:p-10">
