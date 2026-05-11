@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Heebo", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif Hebrew", "Cormorant Garamond", Georgia, serif;
+  --color-cream-50: #fdfbf7;
+  --color-cream-100: #f7f2e8;
+  --color-cream-200: #efe6d5;
+  --color-chocolate: #3d2314;
+  --color-chocolate-light: #5c3d2e;
+  --color-gold: #d4af37;
+  --color-gold-muted: #c9a227;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-chocolate antialiased font-sans;
+  }
+
+  ::selection {
+    @apply bg-gold/25 text-chocolate;
+  }
+}
